@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>요한계시록 10장 본문의 뜻과 실상</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4f46e5',
+                        danger: '#ef4444',
+                        background: '#f1f5f9',
+                    },
+                    fontFamily: {
+                        sans: ['Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'sans-serif'],
+                    },
+                    animation: {
+                        'bounce-slight': 'bounceSlight 0.5s ease-in-out',
+                        'shake': 'shake 0.4s ease-in-out',
+                        'stamp-pop': 'stampPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1)',
+                    },
+                    keyframes: {
+                        bounceSlight: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-5px)' },
+                        },
+                        shake: {
+                            '0%, 100%': { transform: 'translateX(0)' },
+                            '25%': { transform: 'translateX(-4px)' },
+                            '75%': { transform: 'translateX(4px)' },
+                        },
+                        stampPop: {
+                            '0%': { transform: 'scale(0) rotate(20deg)', opacity: '0' },
+                            '100%': { transform: 'scale(1) rotate(-15deg)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+        
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: #f1f5f9;
+            color: #0f172a;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-tap-highlight-color: transparent;
+            overscroll-behavior-y: none;
+        }
+
+        .fade-enter {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .option-btn {
+            min-height: 90px;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            word-break: keep-all;
+            line-height: 1.4;
+        }
+        
+        .option-btn:active { transform: scale(0.97); }
+
+        .option-correct {
+            background-color: #10b981 !important;
+            color: white !important;
+            border-color: #059669 !important;
+            box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39);
+        }
+
+        .option-incorrect {
+            background-color: #ef4444 !important;
+            color: white !important;
+            border-color: #dc2626 !important;
+            box-shadow: 0 4px 14px 0 rgba(239, 68, 68, 0.39);
+        }
+
+        .option-disabled {
+            opacity: 0.6;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <main class="container mx-auto max-w-md h-[100dvh] flex flex-col relative overflow-hidden bg-background shadow-2xl">
+        
+        <!-- View 1: Home / Cover Screen -->
+        <div id="screen-home" class="flex-grow flex flex-col items-center justify-center p-6 text-center z-10 bg-white fade-enter">
+            <div class="mb-8 relative w-32 h-32 flex items-center justify-center bg-indigo-50 rounded-full border-4 border-indigo-100">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-indigo-600 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                </svg>
+            </div>
+            
+            <h1 class="text-3xl font-black text-slate-800 mb-2 tracking-tight">계 10장 본문의 뜻과 실상</h1>
+            <p class="text-lg text-indigo-600 font-bold mb-6">하늘에서 온 계시 책과 약속의 목자<br>(총 31문항)</p>
+            
+            <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200 mb-8 w-full shadow-inner text-left">
+                <ul class="text-[14px] text-slate-600 leading-relaxed font-medium space-y-2">
+                    <li class="flex items-start gap-2">
+                        <span class="text-indigo-500 font-bold mt-0.5">✓</span>
+                        <span>보기 3개 중 알맞은 뜻을 고르세요.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-red-500 font-bold mt-0.5">✓</span>
+                        <span>정답을 맞히면 <b>'인 맞음 도장'</b>이 찍힙니다.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-slate-400 font-bold mt-0.5">✓</span>
+                        <span>틀린 문제는 마지막에 <b>'오답 노트'</b>로 제공됩니다.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <button id="btn-start" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-lg py-5 rounded-2xl shadow-lg transition-transform transform active:scale-95 flex items-center justify-center gap-2">
+                인 맞기
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- View 2: Quiz Screen -->
+        <div id="screen-quiz" class="hidden flex-col h-full bg-slate-50 z-10 relative">
+            
+            <!-- Header Progress -->
+            <div class="bg-white px-4 py-3 flex items-center justify-between z-20 border-b border-slate-100">
+                <button id="btn-quit" class="text-slate-400 hover:text-slate-600 p-2 -ml-2 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                </button>
+                <div class="font-black text-slate-700 tracking-wide flex flex-col items-center">
+                    <div><span id="ui-current-q" class="text-indigo-600 text-xl">1</span> <span class="text-slate-300 mx-0.5">/</span> <span id="ui-total-q">31</span></div>
+                </div>
+                <div class="w-8"></div>
+            </div>
+
+            <!-- Score Area (Simplified Counter) -->
+            <div class="bg-white border-b border-slate-100 px-5 py-3 z-10 shrink-0 shadow-sm flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <!-- Single Stamp Icon -->
+                    <div id="main-stamp-icon" class="w-10 h-10 rounded-full border-2 border-red-500 bg-red-50 flex items-center justify-center text-red-500 font-black text-lg shadow-sm transition-transform duration-300">
+                        인
+                    </div>
+                    <!-- Counters -->
+                    <div class="flex flex-col mt-0.5">
+                        <div class="text-[13px] font-bold text-slate-500 tracking-tight">
+                            <span class="text-emerald-600 font-black text-xl" id="ui-correct-count">0</span>
+                            <span class="text-slate-300 mx-0.5">/</span>
+                            <span>31 획득</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Wrong Counter -->
+                <div class="bg-rose-50 px-3 py-1.5 rounded-lg border border-rose-100 flex items-center gap-1.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-rose-500" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" />
+                    </svg>
+                    <span class="text-sm font-bold text-rose-600" id="ui-wrong-count">0</span>
+                </div>
+            </div>
+
+            <!-- Question Area -->
+            <div class="flex-grow flex flex-col px-5 py-6 overflow-y-auto">
+                
+                <!-- Verse Container -->
+                <div class="bg-indigo-50/70 rounded-2xl p-4 mb-4 border border-indigo-100 flex items-start gap-3 shadow-inner">
+                    <span class="text-indigo-400 mt-0.5 shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </span>
+                    <div>
+                        <div id="verse-num" class="text-[11px] font-black text-indigo-500 mb-1 tracking-wider">계 10:1</div>
+                        <p id="verse-text" class="text-[14px] text-slate-700 font-medium leading-relaxed break-keep">
+                            <!-- Verse text -->
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 mb-6 text-center min-h-[140px] flex flex-col items-center justify-center relative shrink-0">
+                    <span class="absolute top-3 left-4 text-[11px] font-extrabold text-slate-400 tracking-wider">문제</span>
+                    <h2 id="question-text" class="text-2xl md:text-3xl font-black text-slate-800 leading-snug mt-3 break-keep">
+                        <!-- Question text goes here -->
+                    </h2>
+                </div>
+
+                <!-- Options Area -->
+                <div id="options-container" class="space-y-3 mt-auto mb-20 flex-grow flex flex-col justify-end">
+                    <!-- Buttons injected here -->
+                </div>
+                
+                <!-- Feedback overlay -->
+                <div id="feedback-panel" class="hidden fixed bottom-0 left-0 w-full bg-white border-t-2 border-slate-100 shadow-[0_-15px_40px_-15px_rgba(0,0,0,0.15)] p-5 pb-8 z-40 flex flex-col transform translate-y-full transition-transform duration-300 max-w-md mx-auto right-0">
+                    <div class="flex items-start gap-4 mb-4">
+                        <div id="fb-icon-container" class="shrink-0 w-12 h-12 rounded-full flex items-center justify-center mt-1">
+                            <!-- Icon injected here -->
+                        </div>
+                        <div class="flex-grow">
+                            <h3 id="fb-title" class="text-xl font-black mb-1"></h3>
+                            <div id="fb-explanation" class="text-[14px] text-slate-700 leading-relaxed font-medium break-keep">
+                                <!-- Explanation -->
+                            </div>
+                            <p id="fb-subtitle" class="text-[12px] font-bold text-slate-400 mt-2"></p>
+                        </div>
+                    </div>
+                    <button id="btn-next" class="w-full py-4 rounded-2xl font-black text-white text-lg shadow-md active:scale-95 transition-transform mt-2">
+                        다음 문제
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- View 3: Results Screen -->
+        <div id="screen-result" class="hidden flex-col h-full bg-slate-50 z-10 overflow-y-auto">
+            <div class="flex-grow flex flex-col items-center pt-10 p-6 text-center text-slate-800 pb-32">
+                <div class="w-20 h-20 bg-indigo-100 rounded-full flex items-center justify-center mb-4 border-4 border-indigo-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <h2 class="text-2xl font-black text-slate-800 mb-2">최종 결과</h2>
+                
+                <div class="flex items-end justify-center mb-6 bg-white px-8 py-4 rounded-3xl shadow-sm border border-slate-200 w-full max-w-[280px]">
+                    <span id="final-score" class="text-5xl font-black tracking-tighter text-indigo-600">0</span>
+                    <span class="text-lg font-bold text-slate-500 mb-1 ml-2">/ 31 개 획득</span>
+                </div>
+
+                <div id="result-message" class="text-lg font-bold mb-8 px-4 leading-relaxed text-slate-600">
+                    수고하셨습니다!
+                </div>
+                
+                <!-- Wrong Answers Note Area -->
+                <div id="wrong-answers-container" class="w-full max-w-md text-left hidden flex-col">
+                    <h3 class="text-lg font-black text-rose-500 mb-3 flex items-center gap-2 px-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" />
+                        </svg>
+                        다시 확인해볼 문제 (<span id="wrong-count">0</span>개)
+                    </h3>
+                    <div id="wrong-answers-list" class="space-y-3">
+                        <!-- Wrong answers injected here -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="fixed bottom-0 left-0 w-full p-6 bg-white/95 backdrop-blur-md pb-8 border-t border-slate-200 max-w-md mx-auto right-0 z-20">
+                <button id="btn-restart" class="w-full bg-indigo-600 text-white hover:bg-indigo-700 font-black text-lg py-5 rounded-2xl shadow-lg transition-transform transform active:scale-95">
+                    처음부터 다시 도전
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // 개역한글 계시록 10장 구절 데이터
+        const verses = {
+            1: "내가 또 보니 힘센 다른 천사가 구름을 입고 하늘에서 내려 오는데 그 머리 위에 무지개가 있고 그 얼굴은 해 같고 그 발은 불기둥 같으며",
+            2: "그 손에 펴 놓인 작은 책을 들고 그 오른발은 바다를 밟고 왼발은 땅을 밟고",
+            3: "사자의 부르짖는것 같이 큰 소리로 외치니 외칠 때에 일곱 우뢰가 그 소리를 발하더라",
+            4: "일곱 우뢰가 발할 때에 내가 기록하려고 하다가 곧 들으니 하늘에서 소리나서 말하기를 일곱 우뢰가 발한 것을 인봉하고 기록하지 말라 하더라",
+            5: "내가 본바 바다와 땅을 밟고 섰는 천사가 하늘을 향하여 오른손을 들고",
+            6: "세세토록 살아계신 자 곧 하늘과 그 가운데 있는 물건이며 땅과 그 가운데 있는 물건이며 바다와 그 가운데 있는 물건을 창조하신 이를 가리켜 맹세하여 가로되 지체하지 아니하리니",
+            7: "일곱째 천사가 소리 내는 날 그 나팔을 불게 될 때에 하나님의 비밀이 그 종 선지자들에게 전하신 복음과 같이 이루리라",
+            8: "하늘에서 나서 내게 들리던 음성이 또 내게 말하여 가로되 네가 가서 바다와 땅을 밟고 섰는 천사의 손에 펴 놓인 책을 가지라 하기로",
+            9: "내가 천사에게 나아가 작은 책을 달라 한즉 천사가 가로되 갖다 먹어버리라 네 배에는 쓰나 네 입에는 꿀 같이 달리라 하거늘",
+            10: "내가 천사의 손에서 작은 책을 갖다 먹어버리니 내 입에는 꿀 같이 다나 먹은 후에 내 배에서는 쓰게 되더라",
+            11: "저가 내게 말하기를 네가 많은 백성과 나라와 방언과 임금에게 다시 예언하여야 하리라 하더라"
+        };
+
+        // 31 Questions Data from Rev 10
+        const rawData = [
+            { q: "내가", a: "사도 요한, [실상] 새요한", ref: "계 1:2, 계 22:8, 16", v: 1 },
+            { q: "또 보니", a: "여섯째 나팔에 이어 본 것", ref: "", v: 1 },
+            { q: "힘센", a: "권한과 사명이 큰 것", ref: "계 18:1", v: 1 },
+            { q: "다른", a: "계 9장에서 본 천사가 아님", ref: "", v: 1 },
+            { q: "천사", a: "진리의 말씀을 가져다 준 영", ref: "계 1:1, 계 19:10, 계 22:8, 16", v: 1 },
+            { q: "구름을 입고", a: "많은 영과 함께 온 것", ref: "겔 1:4~5, 출 19:9, 16, 마 17:5, 눅 9:34~35, 사 5:6, 계 1:7, 행 1:9~11", v: 1 },
+            { q: "하늘에서 내려오는데", a: "영계 → 육계", ref: "", v: 1 },
+            { q: "그 머리 위에 무지개", a: "언약의 천사임을 나타냄", ref: "창 9:13 계 4:3, 겔 1:28", v: 1 },
+            { q: "그 얼굴은 해 같고 그 발은 불기둥 같으며", a: "하나님과 예수님의 모습과 같음, 말씀을 대언하는 특별한 사명을 띰", ref: "겔 1:27, 계 1:15~16, 계 4장, 시 84:11, 출 3:2 출 34:29, 마 17:1~5", v: 1 },
+            { q: "펴 놓인 작은 책", a: "열린 계시록, 새 유월절 양식인 예수님의 피와 살", ref: "계 5:1, 7, 계 6, 8장, 계 1:1, 마 26:26~29", v: 2 },
+            { q: "바다", a: "세상, 멸망자와 그 교인들", ref: "단 7:3, 17, 계 17:1~5, 15", v: 2 },
+            { q: "땅", a: "육체가 된 배도한 일곱 금촛대 장막 성도", ref: "계 13:3, 8", v: 2 },
+            { q: "밟고", a: "심판", ref: "눅 10:19, 요 12:48, ※ 히 10:12~13", v: 2 },
+            { q: "큰 소리", a: "펼쳐진 책(계시록)의 말씀", ref: "", v: 3 },
+            { q: "일곱 우레", a: "일곱 영", ref: "계 4:5, 계 5:6, 계 11:19", v: 3 },
+            { q: "그 소리", a: "펼쳐진 책(계시록)의 말씀, 진노의 소리(심판)", ref: "※ 단 2:44~45", v: 3 },
+            { q: "발하더라", a: "함께 외침 → 천사가 일곱 영과 함께 심판\n※ 계 16장에서 성취\n[실상] 새요한은 일곱 사명자를 세워 배도자와 멸망자 심판", ref: "", v: 3 },
+            { q: "하늘에서 소리", a: "하나님의 음성", ref: "", v: 4 },
+            { q: "봉하고 기록하지 말라", a: "이유: 새요한이 책을 받아먹고 가르칠 것이기 때문", ref: "계 10:8~11", v: 4 },
+            { q: "창조하신 이", a: "하나님", ref: "계 4:11", v: 6 },
+            { q: "일곱째 천사가 소리", a: "계시록의 참뜻 곧 그 실상을 증거하는 소리", ref: "", v: 7 },
+            { q: "그 나팔", a: "대언의 육체\n[실상] 일곱째 나팔 새요한", ref: "사 58:1, 사 18:3, 계 11:15, 수 6장", v: 7 },
+            { q: "하나님의 비밀이 그 종 선지자들에게 전하신 복음", a: "부활과 영생, 세상 나라가 하나님의 나라가 되는 것", ref: "사 25:6~8, 고전 15:51~54, 계 11:15, 계 20:4~6, 계 21:1~4, 요일 5:13, 요 5:39, 요 6:40, 요 11:25~26", v: 7 },
+            { q: "이루리라", a: "요 14:29", ref: "", v: 7 },
+            { q: "음성", a: "하나님의 음성", ref: "", v: 8 },
+            { q: "펴 놓인 책", a: "열린 계시록", ref: "", v: 8 },
+            { q: "작은 책을 갖다 먹어 버리니", a: "말씀을 모두 깨달아 마음에 새김(소화)\n※ 계시 전달 과정, 계 5, 6, 8, 10장, 계 1:1~3", ref: "", v: 10 },
+            { q: "내 입에는 꿀같이 다나", a: "비밀의 말씀을 깨달은 기쁨, 감추었던 만나", ref: "출 16:4, 31, 요 6장, 계 2:17, 마 6:11", v: 10 },
+            { q: "배에서는 쓰게 되더라", a: "깨달은 후 생각하니 겪을 고난이 많아 괴로움", ref: "민 11:10~15,렘 20:8~9, 18, 겔 3:1~4, 15, 계 11:7, 눅 17:25", v: 10 },
+            { q: "저가 내게 말하기를 네가 많은 백성과 나라와 방언과 임금", a: "바벨론의 각 교회·교단·교인 교리 죄 가운데 있는 모든 교회", ref: "벧전 2:9, 계 17:15, 계 18:2~3, ※ 계 5:9, 계 7.9, 계 10:11, 계 11:9, 계 13:7, 계 14:6", v: 11 },
+            { q: "다시 예언", a: "이유: 사람의 계명으로만 배웠기 때문\n[실상] 1980년 초, 인덕원 기도동산에서 천사로부터 책을 받아먹음.", ref: "사 29:9~14, 계 1:1~3, 계 17:14, 계 18:4, 계 22:18~19", v: 11 }
+        ];
+
+        // App State
+        let state = {
+            questions: [],
+            currentIndex: 0,
+            score: 0,
+            isAnswered: false,
+            options: [],
+            wrongAnswers: []
+        };
+
+        const ROUND_SIZE = 31; // 10장 31문항 전체
+
+        // DOM Elements
+        const els = {
+            screens: {
+                home: document.getElementById('screen-home'),
+                quiz: document.getElementById('screen-quiz'),
+                result: document.getElementById('screen-result')
+            },
+            btns: {
+                start: document.getElementById('btn-start'),
+                quit: document.getElementById('btn-quit'),
+                next: document.getElementById('btn-next'),
+                restart: document.getElementById('btn-restart')
+            },
+            quiz: {
+                currentQ: document.getElementById('ui-current-q'),
+                totalQ: document.getElementById('ui-total-q'),
+                correctCount: document.getElementById('ui-correct-count'),
+                wrongCountUI: document.getElementById('ui-wrong-count'),
+                mainStamp: document.getElementById('main-stamp-icon'),
+                verseNum: document.getElementById('verse-num'),
+                verseText: document.getElementById('verse-text'),
+                questionText: document.getElementById('question-text'),
+                optionsContainer: document.getElementById('options-container')
+            },
+            feedback: {
+                panel: document.getElementById('feedback-panel'),
+                iconBox: document.getElementById('fb-icon-container'),
+                title: document.getElementById('fb-title'),
+                subtitle: document.getElementById('fb-subtitle'),
+                explanation: document.getElementById('fb-explanation')
+            },
+            result: {
+                finalScore: document.getElementById('final-score'),
+                message: document.getElementById('result-message'),
+                wrongContainer: document.getElementById('wrong-answers-container'),
+                wrongList: document.getElementById('wrong-answers-list'),
+                wrongCount: document.getElementById('wrong-count')
+            }
+        };
+
+        // Utility: Shuffle Array
+        function shuffle(array) {
+            let currentIndex = array.length, randomIndex;
+            while (currentIndex > 0) {
+                randomIndex = Math.floor(Math.random() * currentIndex);
+                currentIndex--;
+                [array[currentIndex], array[randomIndex]] = [array[randomIndex], array[currentIndex]];
+            }
+            return array;
+        }
+
+        function init() {
+            els.btns.start.addEventListener('click', startQuiz);
+            els.btns.restart.addEventListener('click', startQuiz);
+            els.btns.quit.addEventListener('click', quitQuiz);
+            els.btns.next.addEventListener('click', nextQuestion);
+        }
+
+        function startQuiz() {
+            // 제시된 문답 순서대로 출제
+            state.questions = [...rawData]; 
+            state.currentIndex = 0;
+            state.score = 0;
+            state.isAnswered = false;
+            state.wrongAnswers = [];
+
+            els.quiz.totalQ.textContent = ROUND_SIZE;
+            
+            // Reset counters
+            els.quiz.correctCount.textContent = '0';
+            els.quiz.wrongCountUI.textContent = '0';
+            
+            showScreen('quiz');
+            loadQuestion();
+        }
+
+        function quitQuiz() {
+            // 모달 박스 대신 confirm 사용 불가 조건이 있으나, 기존 코드의 alert/confirm 대체가 필요합니다.
+            // HTML 기반 메시지 박스를 만드는 대신, 단순 UI 리셋으로 대체합니다. 
+            // (요청 시 confirm을 쓰지 말라는 룰이 있으므로 즉각 홈화면 이동 처리)
+            showScreen('home');
+        }
+
+        function showScreen(screenName) {
+            Object.values(els.screens).forEach(el => {
+                el.classList.add('hidden');
+                el.classList.remove('flex');
+            });
+            els.screens[screenName].classList.remove('hidden');
+            els.screens[screenName].classList.add('flex');
+        }
+
+        function loadQuestion() {
+            state.isAnswered = false;
+            const currentItem = state.questions[state.currentIndex];
+            
+            // Update UI Counters
+            els.quiz.currentQ.textContent = state.currentIndex + 1;
+            
+            // Hide feedback
+            els.feedback.panel.classList.remove('translate-y-0');
+            els.feedback.panel.classList.add('translate-y-full');
+            
+            // Set Verse Text
+            els.quiz.verseNum.textContent = `계 10:${currentItem.v}`;
+            let vText = verses[currentItem.v];
+            
+            // Highlight keyword in verse
+            let keyword = currentItem.q;
+            
+            // 특수 예외 처리 (문제의 텍스트와 성구 텍스트 띄어쓰기가 다른 경우 등)
+            if (keyword === "저가 내게 말하기를 네가 많은 백성과 나라와 방언과 임금") keyword = "많은 백성과 나라와 방언과 임금";
+            if (keyword === "작은 책을 갖다 먹어 버리니") keyword = "작은 책을 갖다 먹어버리니";
+            if (keyword === "일곱 우레") keyword = "일곱 우뢰"; // 성경 원문 표기 반영
+            
+            if (vText.includes(keyword) && keyword.length > 0) {
+                // 특수문자 이스케이프 후 정규식 치환
+                const escapedKeyword = keyword.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                const regex = new RegExp(`(${escapedKeyword})`, 'g');
+                vText = vText.replace(regex, `<span class="font-bold text-indigo-700 bg-indigo-100 px-1 rounded">$1</span>`);
+            }
+            els.quiz.verseText.innerHTML = vText;
+
+            // Set Question Text
+            els.quiz.questionText.textContent = currentItem.q;
+
+            // Generate 3 Options (1 Correct, 2 Random Wrong)
+            const options = [];
+            options.push({ text: currentItem.a, isCorrect: true, ref: currentItem.ref });
+            
+            const pool = rawData.filter(item => item.q !== currentItem.q && item.a !== currentItem.a);
+            const shuffledPool = shuffle(pool);
+            options.push({ text: shuffledPool[0].a, isCorrect: false });
+            options.push({ text: shuffledPool[1].a, isCorrect: false });
+
+            state.options = shuffle(options);
+
+            // Render option buttons
+            els.quiz.optionsContainer.innerHTML = '';
+            state.options.forEach((opt, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'option-btn w-full bg-white border-2 border-slate-200 text-slate-700 font-bold text-[15px] py-4 px-5 rounded-2xl shadow-sm hover:border-indigo-300 active:bg-slate-50 text-left relative flex items-center gap-4';
+                
+                const numBubble = `<div class="shrink-0 w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-black text-sm">${index + 1}</div>`;
+                const textSpan = `<span class="flex-grow">${opt.text.replace(/\n/g, '<br>')}</span>`;
+                
+                btn.innerHTML = `${numBubble} ${textSpan}`;
+                btn.onclick = () => handleAnswer(index, btn);
+                els.quiz.optionsContainer.appendChild(btn);
+            });
+        }
+
+        function handleAnswer(selectedIndex, selectedBtn) {
+            if (state.isAnswered) return;
+            state.isAnswered = true;
+
+            const isCorrect = state.options[selectedIndex].isCorrect;
+            const currentItem = state.questions[state.currentIndex];
+
+            // Disable all buttons and highlight correct
+            const allBtns = els.quiz.optionsContainer.children;
+            for (let i = 0; i < allBtns.length; i++) {
+                allBtns[i].classList.add('option-disabled');
+                
+                if (state.options[i].isCorrect) {
+                    allBtns[i].classList.remove('option-disabled', 'border-slate-200', 'bg-white', 'text-slate-700');
+                    allBtns[i].classList.add('option-correct');
+                    allBtns[i].querySelector('div').classList.add('bg-emerald-600', 'text-white');
+                    allBtns[i].querySelector('div').classList.remove('bg-slate-100', 'text-slate-500');
+                }
+            }
+
+            if (isCorrect) {
+                state.score++;
+                
+                // Update text counter
+                els.quiz.correctCount.textContent = state.score;
+                
+                // Animate single stamp
+                els.quiz.mainStamp.classList.remove('animate-stamp-pop');
+                void els.quiz.mainStamp.offsetWidth; // trigger reflow
+                els.quiz.mainStamp.classList.add('animate-stamp-pop');
+
+                selectedBtn.classList.add('animate-bounce-slight');
+                
+                showFeedback(true, currentItem);
+            } else {
+                // 오답 저장
+                state.wrongAnswers.push({
+                    item: currentItem,
+                    wrongChoice: state.options[selectedIndex].text
+                });
+                
+                // Update wrong text counter
+                els.quiz.wrongCountUI.textContent = state.wrongAnswers.length;
+
+                selectedBtn.classList.remove('option-disabled', 'border-slate-200', 'bg-white', 'text-slate-700');
+                selectedBtn.classList.add('option-incorrect', 'animate-shake');
+                selectedBtn.querySelector('div').classList.add('bg-red-600', 'text-white');
+                selectedBtn.querySelector('div').classList.remove('bg-slate-100', 'text-slate-500');
+                
+                showFeedback(false, currentItem);
+            }
+        }
+
+        function showFeedback(isCorrect, item) {
+            els.feedback.panel.classList.remove('hidden');
+            setTimeout(() => {
+                els.feedback.panel.classList.remove('translate-y-full');
+                els.feedback.panel.classList.add('translate-y-0');
+            }, 50);
+
+            if (isCorrect) {
+                els.feedback.iconBox.className = 'shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-emerald-100 text-emerald-600';
+                els.feedback.iconBox.innerHTML = '<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>';
+                els.feedback.title.textContent = '정답입니다! 도장 획득!';
+                els.feedback.title.className = 'text-xl font-black text-emerald-600 mb-1';
+                els.btns.next.className = 'w-full py-4 rounded-2xl font-black text-white text-lg shadow-md active:scale-95 transition-transform bg-emerald-500 hover:bg-emerald-600 mt-2';
+            } else {
+                els.feedback.iconBox.className = 'shrink-0 w-12 h-12 rounded-full flex items-center justify-center bg-red-100 text-rose-500';
+                els.feedback.iconBox.innerHTML = '<svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M6 18L18 6M6 6l12 12"></path></svg>';
+                els.feedback.title.textContent = '틀렸습니다! (오답 추가)';
+                els.feedback.title.className = 'text-xl font-black text-rose-500 mb-1';
+                els.btns.next.className = 'w-full py-4 rounded-2xl font-black text-white text-lg shadow-md active:scale-95 transition-transform bg-indigo-500 hover:bg-indigo-600 mt-2';
+            }
+
+            els.feedback.explanation.innerHTML = `<span class="text-indigo-600 font-extrabold">[${item.q}]</span>의 뜻은<br><span class="font-bold text-slate-800">${item.a.replace(/\n/g, '<br>')}</span> 입니다.`;
+            els.feedback.subtitle.textContent = item.ref ? `참고 성구: ${item.ref}` : '';
+        }
+
+        function nextQuestion() {
+            state.currentIndex++;
+            if (state.currentIndex >= state.questions.length) {
+                finishQuiz();
+            } else {
+                loadQuestion();
+            }
+        }
+
+        function finishQuiz() {
+            showScreen('result');
+            
+            els.result.finalScore.textContent = state.score;
+
+            // Result Messages
+            if (state.score === ROUND_SIZE) {
+                els.result.message.innerHTML = "완벽합니다!<br><span class=\"text-emerald-500 text-base\">모든 인을 모두 맞으셨습니다!</span>";
+            } else if (state.score >= 25) {
+                els.result.message.innerHTML = "대단해요!<br><span class=\"text-indigo-500 text-base\">조금만 더 복습하면 완벽해질 거예요.</span>";
+            } else if (state.score >= 15) {
+                els.result.message.innerHTML = "좋은 시도입니다!<br><span class=\"text-amber-500 text-base\">틀린 문제를 다시 한 번 확인해보세요.</span>";
+            } else {
+                els.result.message.innerHTML = "꾸준함이 답입니다!<br><span class=\"text-rose-500 text-base\">아래 오답 노트를 보며 다시 암기해보세요!</span>";
+            }
+
+            // 오답 노트 렌더링
+            if (state.wrongAnswers.length > 0) {
+                els.result.wrongContainer.classList.remove('hidden');
+                els.result.wrongContainer.classList.add('flex');
+                els.result.wrongCount.textContent = state.wrongAnswers.length;
+                els.result.wrongList.innerHTML = state.wrongAnswers.map((wrong) => `
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-rose-100 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-1 h-full bg-rose-400"></div>
+                        <h4 class="text-[15px] font-black text-slate-800 mb-2 leading-snug break-keep"><span class="text-rose-500 mr-1">Q.</span>${wrong.item.q}</h4>
+                        <div class="bg-rose-50/50 rounded-xl p-3 mb-2 border border-rose-100/50">
+                            <span class="text-[11px] font-bold text-rose-500 block mb-1">내가 고른 답</span>
+                            <p class="text-sm text-slate-600 font-medium line-through break-keep">${wrong.wrongChoice.replace(/\n/g, '<br>')}</p>
+                        </div>
+                        <div class="bg-emerald-50/50 rounded-xl p-3 border border-emerald-100/50">
+                            <span class="text-[11px] font-bold text-emerald-600 block mb-1">정답</span>
+                            <p class="text-sm text-slate-800 font-bold break-keep">${wrong.item.a.replace(/\n/g, '<br>')}</p>
+                            ${wrong.item.ref ? `<p class="text-[12px] font-bold text-slate-400 mt-1.5 pt-1.5 border-t border-emerald-100/50">참고: ${wrong.item.ref}</p>` : ''}
+                        </div>
+                    </div>
+                `).join('');
+            } else {
+                els.result.wrongContainer.classList.add('hidden');
+                els.result.wrongContainer.classList.remove('flex');
+                els.result.wrongList.innerHTML = '';
+            }
+        }
+
+        // Start
+        window.onload = init;
+
+    </script>
+</body>
+</html>
